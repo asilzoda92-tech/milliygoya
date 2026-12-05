@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF hujjat ko‘rinishi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo-area">
+                <img src="bino.jpg" alt="FDU Logo" class="logo">
+                <div class="title-area">
+                    <h1 id="documentTitle">PDF hujjat ko‘rinishi</h1>
+                    <h2>Farg‘ona davlat universiteti</h2>
+                    <h3>Milliy g‘oya, ma’naviyat asoslari va huquq ta’limi kafedrasi</h3>
+                </div>
+            </div>
+            <a class="main-search" href="javascript:history.back()" style="text-decoration:none;">⬅️ Orqaga</a>
+        </div>
+    </header>
+
+    <main class="pdf-page-wrap">
+        <div class="pdf-toolbar">
+            <a id="downloadLink" class="btn-doc" href="#" target="_blank">PDF hujjatini ochish</a>
+            <a class="btn-back" href="index.html">Asosiy sahifa</a>
+        </div>
+        <iframe id="pdfFrame" class="pdf-viewer" title="PDF hujjat ko‘rinishi"></iframe>
+    </main>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const file = params.get('file') || 'docs/malaka_bakalavr.pdf';
+        const title = params.get('title') || 'PDF hujjat ko‘rinishi';
+
+        document.getElementById('documentTitle').textContent = title;
+        document.title = title;
+
+        const safeFile = file.replace(/[^a-zA-Z0-9_\/.\-]/g, '');
+        document.getElementById('pdfFrame').src = safeFile;
+        document.getElementById('downloadLink').href = safeFile;
+    </script>
+</body>
+</html>

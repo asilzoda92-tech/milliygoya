@@ -3,193 +3,128 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Milliy g‘oya kafedrasi</title>
+    <title>Milliy g'oya kafedrasi</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
-    <header>
-        <div class="logo-area">
-            <span class="univ-name">Farg‘ona davlat universiteti</span>
-            <span class="faculty-name">Tarix fakulteti</span>
-            <h1 class="dept-name">Milliy g‘oya kafedrasi</h1>
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="contact-info">
+                <span><i class="fas fa-phone"></i> +998 73 244 44 02</span>
+                <span><i class="fas fa-envelope"></i> info@fdu.uz</span>
+            </div>
+            <div class="social-search">
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="top-search">
+                    <i class="fas fa-search"></i> Qidiruv
+                </div>
+            </div>
         </div>
+    </div>
 
-        <nav>
-            <a href="index.html">Bosh sahifa</a>
-            <a href="about.html">Kafedra haqida</a>
-            <a href="teachers.html">Professor-o'qituvchilar</a>
-            <a href="#syllabus">O'quv dasturlari</a>
-        </nav>
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo-area">
+                <img src="bino.jpg" alt="FDU Logo" class="logo">
+                <div class="title-area">
+                    <h1>FARG‘ONA DAVLAT UNIVERSITETI</h1>
+                    <h2>Tarix fakulteti</h2>
+                    <h3>Milliy g‘oya, ma’naviyat asoslari va huquq ta’limi kafedrasi</h3>
+                </div>
+            </div>
+            <div class="main-search">
+                <i class="fas fa-search"></i> Qidiruv
+            </div>
+        </div>
     </header>
 
-    <section id="home">
-        <div id="hero">
-            <img src="bino.jpg" alt="Universitet binosi" class="banner-img">
+    <nav class="navbar">
+        <div class="container">
+            <ul>
+                <li><a href="index.html" class="active">BOSH SAHIFA</a></li>
+                <li><a href="about.html">KAFEDRA HAQIDA</a></li>
+                <li><a href="teachers.html">PROFESSOR-O'QITUVCHILAR</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">O'QUV DASTURLARI <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li class="dropdown-submenu">
+                            <a href="#" class="dropdown-toggle">BAKALAVR <i class="fas fa-chevron-right submenu-arrow"></i></a>
+                            <ul class="dropdown-menu submenu">
+                                <li><a href="bakalavr_milliy_goya.html#reja">60111100 — O‘quv rejalar</a></li>
+                                <li><a href="bakalavr_milliy_goya.html#kunduzgi">Kunduzgi ta’lim</a></li>
+                                <li><a href="bakalavr_milliy_goya.html#sirtqi">Sirtqi ta’lim</a></li>
+                                <li><a href="bakalavr_milliy_goya.html#kechki">Kechki ta’lim</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown-submenu">
+                            <a href="#" class="dropdown-toggle">MAGISTRATURA <i class="fas fa-chevron-right submenu-arrow"></i></a>
+                            <ul class="dropdown-menu submenu">
+                                <li><a href="magistratura.html#reja">70111101 — O‘quv rejalar</a></li>
+                                <li><a href="magistratura.html#kunduzgi">Kunduzgi ta’lim</a></li>
+                                <li><a href="magistratura.html#sirtqi">Sirtqi ta’lim</a></li>
+                                <li><a href="magistratura.html#kechki">Kechki ta’lim</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="#">YANGILIKLAR</a></li>
+                <li><a href="#">GALEREYA</a></li>
+                <li><a href="#">ALOQA</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Milliy g‘oya kafedrasi</h1>
+            <p>Yuksak ma’naviyat – kelajak poydevori</p>
+            <a href="about.html" class="btn-more">BATAFSIL <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <script>
+        function showProgram(id) {
+            // Barcha tugma va kontentlardan "active" klassini olib tashlash
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.program-content').forEach(content => content.classList.remove('active'));
+
+            // Bosilgan tugma va tegishli kontentga "active" qo'shish
+            if(event && event.target) {
+                event.target.classList.add('active');
+            }
+            document.getElementById(id).classList.add('active');
+        }
+    </script>
+    <footer class="footer">
+    <div class="container footer-content">
+
+        <div class="footer-left">
+            <h3>Farg‘ona davlat universiteti</h3>
+            <p>Tarix fakulteti</p>
+            <p>Milliy g‘oya, ma’naviyat asoslari va huquq ta’limi kafedrasi</p>
         </div>
 
-        <div class="welcome-section">
-            <h2>Milliy g‘oya kafedrasiga xush kelibsiz!</h2>
-            <section class="stats-section">
-    <div class="stat-card">
-        <span class="stat-number" data-target="12">0</span>
-        <h3>Professor-o‘qituvchilar</h3>
-    </div>
-
-    <div class="stat-card">
-        <span class="stat-number" data-target="58">0</span>
-        <h3>Bitiruvchilar</h3>
-    </div>
-
-    <div class="stat-card">
-        <span class="stat-number" data-target="38">0</span>
-        <h3>Fanlar</h3>
-    </div>
-
-    <div class="stat-card">
-        <span class="stat-number" data-target="10">0</span>
-        <h3>Mukofotlar</h3>
-    </div>
-</section>
-            <div class="program-grid">
-                
-                                   
-                   <div class="program-card">
-    <div class="program-header" onclick="toggleProgram('bakalavr-content', this)">
-        <div>
-            <span class="program-badge">Bakalavriat</span>
-            <h3 class="program-title">Milliy g‘oya, ma’naviyat asoslari va huquq ta‘limi yo‘nalishi</h3>
+        <div class="footer-right">
+            <h4>Sayt muallifi</h4>
+            <p class="author-name"><strong>Mo‘ysinov Asilbek Adxam o‘g‘li</strong></p>
+            <p>Front-end / Web Developer</p>
+            <p>© 2026 Farg‘ona davlat universiteti • Barcha huquqlar himoyalangan.</p>
         </div>
-        <div class="right-area">
-            <span class="program-code">60111100</span>
-            <span class="arrow">▼</span>
-        </div>
-    </div>
 
-    <div id="bakalavr-content" class="accordion-content">
-        <div class="sub-menu-grid">
-            <a href="docs/malaka_bakalavr.pdf" target="_blank" class="sub-menu-item">
-                <span class="icon">📋</span>
-                <div>
-                    <h4>Malaka talablari</h4>
-                    <p>Davlat ta'lim standartlari</p>
-                </div>
-            </a>
-            <a href="docs/reja_bakalavr.pdf" target="_blank" class="sub-menu-item">
-                <span class="icon">📅</span>
-                <div>
-                    <h4>O‘quv rejalar</h4>
-                    <p>Fanlar taqsimoti va semestrlar</p>
-                </div>
-            </a>
-            <a href="docs/dastur_bakalavr.pdf" target="_blank" class="sub-menu-item">
-                <span class="icon">📚</span>
-                <div>
-                    <h4>O‘quv dasturlari</h4>
-                    <p>Fanlar mundarijasi va dasturi</p>
-                </div>
-            </a>
-            <a href="bitiruvchilar.html" class="sub-menu-item">
-                <span class="icon">🎓</span>
-                <div>
-                    <h4>Bitiruvchilar</h4>
-                    <p>Talabalar ro'yxati va yutuqlari</p>
-                </div>
-            </a>
-            <a href="iqtidorli_talabalar.html" class="sub-menu-item">
-                <span class="icon">⭐</span>
-                <div>
-                    <h4>Iqtidorli talabalar</h4>
-                    <p>Yutuqlar va ilmiy faoliyatlar</p>
-                </div>
-            </a>
-        </div>
-    </div>
-</div>
-
-<div class="program-card">
-    <div class="program-header" onclick="toggleProgram('magistr-content', this)">
-        <div>
-            <span class="program-badge master">Magistratura</span>
-            <h3 class="program-title">Ijtimoiy-gumanitar fanlarni o‘qtish metodikasi (ma’naviyat asoslari) mutaxassisligi</h3>
-        </div>
-        <div class="right-area">
-            <span class="program-code">70111101</span>
-            <span class="arrow">▼</span>
-        </div>
-    </div>
-    
-    <div id="magistr-content" class="accordion-content">
-        <div class="sub-menu-grid">
-            <a href="docs/malaka_magistr.pdf" target="_blank" class="sub-menu-item">
-                <span class="icon">📋</span>
-                <div>
-                    <h4>Malaka talablari</h4>
-                    <p>Magistratura mutaxassislik talablari</p>
-                </div>
-            </a>
-            <a href="docs/reja_magistr.pdf" target="_blank" class="sub-menu-item">
-                <span class="icon">📅</span>
-                <div>
-                    <h4>O‘quv rejalar</h4>
-                    <p>Ilmiy va o'quv rejalari majmuasi</p>
-                </div>
-            </a>
-            <a href="docs/dastur_magistr.pdf" target="_blank" class="sub-menu-item">
-                <span class="icon">📚</span>
-                <div>
-                    <h4>O‘quv dasturlari</h4>
-                    <p>Mutaxassislik fanlari dasturlari</p>
-                </div>
-            </a>
-        </div>
-    </div>
-</div>
-
-            </div> </div> </section> <script>
-        function toggleProgram(contentId, headerElement) {
-            const content = document.getElementById(contentId);
-            const card = headerElement.parentElement;
-            const arrow = headerElement.querySelector('.arrow');
-            
-            // Faol klasni o'zgartirish
-            card.classList.toggle('active');
-            
-            if (card.classList.contains('active')) {
-                // Ichidagi tugmalarning haqiqiy balandligini o'lchab ochadi
-                content.style.maxHeight = content.scrollHeight + "px";
-                arrow.style.transform = "rotate(180deg)";
-            } else {
-                // Yopilganda balandlikni nol qiladi
-                content.style.maxHeight = "0";
-                arrow.style.transform = "rotate(0deg)";
-           }
-}
-</script>
-
-<!-- --- SAYTNING ENG PASTKI MUALLIF QISMI (FOOTER) --- -->
-<footer class="site-footer">
-    <div class="footer-container">
-        <p class="copyright">&copy; 2026 Farg‘ona davlat universiteti. Barcha huquqlar himoyalangan.</p>
-        <p class="developer">Dasturchi va muallif: <a href="Mo‘ydinov Asilbek Adxam o‘g‘li" target="_blank">Mo‘ydinov Asilbek Adxam o‘g‘li</a></p>
     </div>
 </footer>
-<script>
-const counters = document.querySelectorAll('.stat-number');
-counters.forEach(counter => {
-    const updateCounter = () => {
-        const target = +counter.getAttribute('data-target');
-        const count = +counter.innerText;
-        const increment = target / 100;
-        if(count < target){
-            counter.innerText = Math.ceil(count + increment);
-            setTimeout(updateCounter, 20);
-        } else {
-            counter.innerText = target;
-        }
-    };
-    updateCounter();
-});
-</script>
 </body>
 </html>
